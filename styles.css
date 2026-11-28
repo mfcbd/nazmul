@@ -139,9 +139,21 @@ h1 em { color: var(--green); font-style: normal; }
 .experience-intro h2 { margin-top: 24px; }
 .timeline { border-top: 1px solid var(--line); }
 .timeline-item {
-  min-height: 150px; display: grid; grid-template-columns: 32% 68%; align-items: center;
+  min-height: 150px; display: grid; grid-template-columns: 72px 28% calc(72% - 72px); align-items: center;
   border-bottom: 1px solid var(--line);
 }
+.company-logo {
+  width: 48px; height: 48px; border-radius: 12px; background: white;
+  display: grid; place-items: center; overflow: hidden;
+  box-shadow: 0 6px 18px rgba(23,33,29,.08); justify-self: start;
+}
+.company-logo img { width: 70%; height: 70%; object-fit: contain; }
+.text-logo {
+  font-family: "Manrope", sans-serif; font-size: 14px; font-weight: 800;
+  letter-spacing: -.04em; color: white; background: var(--ink);
+}
+.education-logo { background: #b8a7d7; }
+.award-logo { background: var(--lime); color: var(--ink); font-size: 20px; }
 .timeline-date { font-size: 12px; color: #747d78; }
 .timeline-item h3 { font-size: 21px; margin: 0 0 8px; }
 .timeline-item div p { margin: 0; color: #747d78; font-size: 14px; }
@@ -209,7 +221,8 @@ h1 em { color: var(--green); font-style: normal; }
   .service-item { min-height: 160px; grid-template-columns: 12% 66% 22%; }
   .service-item p { grid-column: 2 / 4; padding-right: 20px; margin: -18px 0 18px; }
   .service-arrow { grid-column: 3; grid-row: 1; }
-  .timeline-item { grid-template-columns: 34% 66%; }
+  .timeline-item { min-height: 132px; grid-template-columns: 58px 32% calc(68% - 58px); }
+  .company-logo { width: 42px; height: 42px; }
   .footer { height: 150px; }
   .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; gap: 18px; }
   .footer p { margin: 0; }
